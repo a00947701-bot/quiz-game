@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily GK Quiz</title>
+  <link rel="stylesheet" href="stle.css" />
+</head>
+<body>
+  <div class="card">
+    <div id="register">
+      <h1>Daily GK Quiz</h1>
+      <input id="name" placeholder="Full Name" />
+      <input id="class" placeholder="Class" />
+      <input id="roll" placeholder="Roll Number" />
+      <input id="school" placeholder="School Name" />
+      <button onclick="startQuiz()">Start Quiz</button>
+    </div>
+
+    <div id="quiz" class="hidden">
+      <div id="timer">⏰ 20</div>
+      <div id="progress"><div id="bar"></div></div>
+      <h2 id="question"></h2>
+      <div id="answers"></div>
+    </div>
+
+    <div id="result" class="hidden">
+      <h1>Quiz Complete</h1>
+      <h2 id="player"></h2>
+      <h2 id="score"></h2>
+      <h2 id="rank"></h2>
+      <button onclick="location.reload()">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
